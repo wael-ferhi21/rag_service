@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Weight Loss Plan",
+    "goal_type": "weight_loss",
+    "meals": [
+      { "name": "Oatmeal with Berries", "calories": 180 },
+      { "name": "Grilled Chicken Salad", "calories": 350 },
+      { "name": "Apple", "calories": 95 },
+      { "name": "Baked Salmon with Vegetables", "calories": 450 }
+    ]
+  },
+  {
+    "name": "Maintenance Plan",
+    "goal_type": "maintenance",
+    "meals": [
+      { "name": "Greek Yogurt", "calories": 120 },
+      { "name": "Steak & Veggies", "calories": 600 },
+      { "name": "Brown Rice Bowl", "calories": 450 },
+      { "name": "Mixed Nuts", "calories": 180 }
+    ]
+  },
+  {
+    "name": "Muscle Gain Plan",
+    "goal_type": "muscle_gain",
+    "meals": [
+      { "name": "Protein Pancakes", "calories": 450 },
+      { "name": "Chicken Rice Bowl", "calories": 700 },
+      { "name": "Protein Shake", "calories": 300 },
+      { "name": "Salmon with Sweet Potato", "calories": 650 }
+    ]
+  },
+  {
+    "name": "High Protein Plan",
+    "goal_type": "muscle_gain",
+    "meals": [
+      { "name": "Egg Omelette", "calories": 320 },
+      { "name": "Turkey Sandwich", "calories": 450 },
+      { "name": "Cottage Cheese", "calories": 200 },
+      { "name": "Lean Beef with Rice", "calories": 700 }
+    ]
+  },
+  {
+    "name": "Low Carb Plan",
+    "goal_type": "weight_loss",
+    "meals": [
+      { "name": "Scrambled Eggs", "calories": 250 },
+      { "name": "Chicken Caesar Salad", "calories": 400 },
+      { "name": "Almonds", "calories": 170 },
+      { "name": "Grilled Fish & Broccoli", "calories": 420 }
+    ]
+  },
+  {
+    "name": "Balanced Nutrition Plan",
+    "goal_type": "maintenance",
+    "meals": [
+      { "name": "Whole Wheat Toast & Eggs", "calories": 300 },
+      { "name": "Turkey Wrap", "calories": 450 },
+      { "name": "Fruit Salad", "calories": 180 },
+      { "name": "Chicken Pasta", "calories": 650 }
+    ]
+  },
+  {
+    "name": "Vegetarian Plan",
+    "goal_type": "maintenance",
+    "meals": [
+      { "name": "Avocado Toast", "calories": 320 },
+      { "name": "Lentil Soup", "calories": 350 },
+      { "name": "Greek Yogurt with Honey", "calories": 180 },
+      { "name": "Tofu Stir Fry", "calories": 500 }
+    ]
+  },
+  {
+    "name": "Keto Plan",
+    "goal_type": "weight_loss",
+    "meals": [
+      { "name": "Bacon & Eggs", "calories": 400 },
+      { "name": "Chicken Avocado Salad", "calories": 450 },
+      { "name": "Cheese Snack", "calories": 150 },
+      { "name": "Beef with Green Beans", "calories": 550 }
+    ]
+  },
+  {
+    "name": "Athlete Performance Plan",
+    "goal_type": "performance",
+    "meals": [
+      { "name": "Oats with Banana", "calories": 400 },
+      { "name": "Chicken Pasta", "calories": 750 },
+      { "name": "Protein Bar", "calories": 250 },
+      { "name": "Salmon with Rice", "calories": 700 }
+    ]
+  },
+  {
+    "name": "Healthy Lifestyle Plan",
+    "goal_type": "maintenance",
+    "meals": [
+      { "name": "Fruit Smoothie", "calories": 250 },
+      { "name": "Grilled Chicken Wrap", "calories": 450 },
+      { "name": "Mixed Nuts", "calories": 180 },
+      { "name": "Turkey & Vegetables", "calories": 550 }
+    ]
+  }
+]
