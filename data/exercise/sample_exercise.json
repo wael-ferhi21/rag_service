@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Push-up",
+    "muscle_groups": "chest, triceps",
+    "difficulty": "medium",
+    "description": "Bodyweight chest exercise",
+    "instructions": "Keep body straight, lower until chest nearly touches ground"
+  },
+  {
+    "name": "Squat",
+    "muscle_groups": "quads, glutes",
+    "difficulty": "easy",
+    "description": "Lower body movement",
+    "instructions": "Keep back straight, push through heels"
+  },
+  {
+    "name": "Bench Press",
+    "muscle_groups": "chest, shoulders, triceps",
+    "difficulty": "medium",
+    "description": "Compound upper-body strength exercise",
+    "instructions": "Lower the bar to the chest and press upward with control"
+  },
+  {
+    "name": "Deadlift",
+    "muscle_groups": "hamstrings, glutes, lower back",
+    "difficulty": "hard",
+    "description": "Full-body strength exercise",
+    "instructions": "Keep your back neutral and lift the weight by extending hips and knees"
+  },
+  {
+    "name": "Pull-up",
+    "muscle_groups": "lats, biceps",
+    "difficulty": "hard",
+    "description": "Upper-body pulling exercise",
+    "instructions": "Pull your body up until your chin passes the bar"
+  },
+  {
+    "name": "Lunges",
+    "muscle_groups": "quads, glutes, hamstrings",
+    "difficulty": "easy",
+    "description": "Single-leg lower body exercise",
+    "instructions": "Step forward and lower until both knees form 90-degree angles"
+  },
+  {
+    "name": "Plank",
+    "muscle_groups": "core, shoulders",
+    "difficulty": "easy",
+    "description": "Core stability exercise",
+    "instructions": "Maintain a straight body position while supporting yourself on forearms and toes"
+  },
+  {
+    "name": "Shoulder Press",
+    "muscle_groups": "shoulders, triceps",
+    "difficulty": "medium",
+    "description": "Overhead pressing movement",
+    "instructions": "Press the weights overhead until arms are fully extended"
+  },
+  {
+    "name": "Bent-over Row",
+    "muscle_groups": "lats, rhomboids, biceps",
+    "difficulty": "medium",
+    "description": "Compound back exercise",
+    "instructions": "Pull the weight toward your torso while keeping your back flat"
+  },
+  {
+    "name": "Leg Press",
+    "muscle_groups": "quads, glutes",
+    "difficulty": "easy",
+    "description": "Machine-based lower-body exercise",
+    "instructions": "Push the platform away using your heels without locking your knees"
+  },
+  {
+    "name": "Bicep Curl",
+    "muscle_groups": "biceps",
+    "difficulty": "easy",
+    "description": "Arm isolation exercise",
+    "instructions": "Curl the weight upward while keeping elbows close to the body"
+  },
+  {
+    "name": "Tricep Dips",
+    "muscle_groups": "triceps, chest",
+    "difficulty": "medium",
+    "description": "Bodyweight arm exercise",
+    "instructions": "Lower yourself until elbows reach 90 degrees, then push back up"
+  },
+  {
+    "name": "Russian Twist",
+    "muscle_groups": "core, obliques",
+    "difficulty": "medium",
+    "description": "Rotational abdominal exercise",
+    "instructions": "Rotate your torso side to side while keeping your core engaged"
+  },
+  {
+    "name": "Mountain Climbers",
+    "muscle_groups": "core, shoulders, legs",
+    "difficulty": "medium",
+    "description": "Cardio and core exercise",
+    "instructions": "Drive knees toward the chest alternately at a steady pace"
+  },
+  {
+    "name": "Lat Pulldown",
+    "muscle_groups": "lats, biceps",
+    "difficulty": "easy",
+    "description": "Machine-based back exercise",
+    "instructions": "Pull the bar to the upper chest while squeezing the shoulder blades"
+  },
+  {
+    "name": "Hip Thrust",
+    "muscle_groups": "glutes, hamstrings",
+    "difficulty": "medium",
+    "description": "Glute-focused lower body exercise",
+    "instructions": "Drive hips upward until the body forms a straight line from shoulders to knees"
+  },
+  {
+    "name": "Calf Raise",
+    "muscle_groups": "calves",
+    "difficulty": "easy",
+    "description": "Lower leg strengthening exercise",
+    "instructions": "Rise onto the balls of your feet and lower slowly"
+  },
+  {
+    "name": "Burpees",
+    "muscle_groups": "full body",
+    "difficulty": "hard",
+    "description": "High-intensity bodyweight exercise",
+    "instructions": "Perform a squat, jump into a plank, return to squat, and explode upward"
+  },
+  {
+    "name": "Bicycle Crunch",
+    "muscle_groups": "core, obliques",
+    "difficulty": "easy",
+    "description": "Abdominal exercise",
+    "instructions": "Alternate elbow-to-opposite-knee movements in a cycling motion"
+  },
+  {
+    "name": "Leg Extension",
+    "muscle_groups": "quads",
+    "difficulty": "easy",
+    "description": "Machine-based quadriceps isolation exercise",
+    "instructions": "Extend the legs fully and lower the weight with control"
+  }
+]
