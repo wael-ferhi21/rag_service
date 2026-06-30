@@ -34,6 +34,7 @@ class ChatRequest(BaseModel):
     user_id: str
     session_id: str
     message: str
+    image: Optional[str] = None
     # Optional: Node.js can send it directly; otherwise FastAPI will try MongoDB.
     user_context: Optional[UserContextModel] = None
 
